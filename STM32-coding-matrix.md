@@ -1,5 +1,5 @@
 
-# STM32[F0](#f0-architecture)51[R](#r-pin-count)[8](#8-flash-size ###) #
+# STM32[F0](#f0-architecture)51[R](#r-pin-count)[8](#8-flash-size) #
 
 ### F0 Architecture ###
 
