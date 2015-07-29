@@ -1,5 +1,5 @@
 
-# STM32[F0](### F0 Architecture ###)51[R](### R Package ###)[8](### 8 Flash size ###) #
+# STM32[F0](#f0-architecture)51[R](#r-pin-count)[8](#8-flash-size ###) #
 
 ### F0 Architecture ###
 
@@ -15,7 +15,7 @@
 | L1   | CortexM3  |   32MHz  | Ultra low-power  |
 | L3   | CortexM4  |   80MHz  | Ultra low-power  |
 
-### R Package ###
+### R Pin count ###
 
 | Code | Pin count |
 |------|-----------|
