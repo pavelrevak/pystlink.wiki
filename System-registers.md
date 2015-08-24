@@ -1,4 +1,5 @@
-# Links to arm documentations for some systems registers
+# Links to ARM doc
+...for some systems registers
 
 ### Cortex M devices generic user guide
 
