@@ -3,17 +3,17 @@
 
 ### F0 Architecture ###
 
-| Code | Core      | Max freq |                  |
-|:----:|-----------|---------:|------------------|
-| F0   | CortexM0  |   48MHz  | Mainstream       |
-| F1   | CortexM3  |   72MHz  | Mainstream       |
-| F2   | CortexM3  |  120MHz  | High performance |
-| F3   | CortexM4  |   72MHz  | Mainstream       |
-| F4   | CortexM4  |  180MHz  | High performance |
-| F7   | CortexM7  |  216MHz  | High performance |
-| L0   | CortexM0+ |   32MHz  | Ultra low-power  |
-| L1   | CortexM3  |   32MHz  | Ultra low-power  |
-| L3   | CortexM4  |   80MHz  | Ultra low-power  |
+| Code | Core      | Max freq | Max FLASH | Max SRAM |                   |
+|:----:|-----------|---------:|----------:|---------:|-------------------|
+| F0   | CortexM0  |   48MHz  |    256 KB |    32 KB |  Mainstream       |
+| F1   | CortexM3  |   72MHz  |   1024 KB |    96 KB |  Mainstream       |
+| F2   | CortexM3  |  120MHz  |   1024 KB |   128 KB |  High performance |
+| F3   | CortexM4  |   72MHz  |    512 KB |    80 KB |  Mainstream       |
+| F4   | CortexM4  |  180MHz  |   2048 KB |   256 KB |  High performance |
+| F7   | CortexM7  |  216MHz  |   1024 KB |   320 KB |  High performance |
+| L0   | CortexM0+ |   32MHz  |     64 KB |     8 KB |  Ultra low-power  |
+| L1   | CortexM3  |   32MHz  |    512 KB |    80 KB |  Ultra low-power  |
+| L4   | CortexM4  |   80MHz  |   1024 KB |   128 KB |  Ultra low-power  |
 
 ### R Pin count ###
 
