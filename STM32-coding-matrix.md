@@ -11,6 +11,7 @@
 | F3   | CortexM4  |   72MHz  |  16KB -  512KB |  16KB -  80KB |  32 - 144 |  Mainstream       |
 | F4   | CortexM4  |  180MHz  |  64KB - 2048KB |  32KB - 384KB |  36 - 216 |  High performance |
 | F7   | CortexM7  |  216MHz  | 512KB - 2048KB | 320KB - 512KB | 100 - 216 |  High performance |
+| H7   | CortexM7  |  400MHz  |         2048KB |        1024KB | 100 - 265 |  High performance |
 | L0   | CortexM0+ |   32MHz  |   8KB -  192KB |   2KB -  20KB |  14 - 100 |  Ultra low-power  |
 | L1   | CortexM3  |   32MHz  |  32KB -  512KB |   4KB -  80KB |  48 - 144 |  Ultra low-power  |
 | L4   | CortexM4  |   80MHz  | 256KB - 1024KB |  64KB - 128KB |  32 - 144 |  Ultra low-power  |
@@ -39,6 +40,7 @@
 | U    |       63  |   |      176  | I    |
 | V    |      100  |   |      208  | B    |
 | Z    |      144  |   |      216  | N    |
+| X    |      240  |   |      240  | X    |
 
 
 ### 8 Flash size ###
